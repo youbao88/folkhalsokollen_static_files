@@ -1192,7 +1192,7 @@ const indicator_info = {
     läsa_mer_1_link:
       "https://www.folkhalsorapportstockholm.se/rapporten2/levnadsvanor/alkoholvanor/",
   },
-  "Har testat lustgas någon gång ": {
+  "Har testat lustgas någon gång": {
     definition:
       "Andel (%) unga som uppger att de någon gång testat att sniffa tex lustgas, frågan inkluderar även butangas från tändare eller drivgas från sprayburkar. Lustgas (dikväveoxid) används inom vården som smärtlindring och då tillsammans med syrgas. När ungdomar använder lustgas kommer den ofta från livsmedelshandeln, avsedd som drivgas för bland annat gräddsifoner. Gasen är färglös och ger upphov till ett kortvarigt rus.",
     källa: "Stockholmsenkäten",
