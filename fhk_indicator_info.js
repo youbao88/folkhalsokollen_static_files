@@ -20,44 +20,44 @@ const källa_url_map = {
     "https://www.folkhalsokollen.se/datakallor/stockholmsenkaten/",
   Graviditetsregistret:
     "https://www.folkhalsokollen.se/datakallor/graviditetsregistret/",
-  Miljöhälsoenkäten:
+  "Miljöhälsoenkäten 2023":
     "https://www.folkhalsokollen.se/datakallor/miljohalsoenkaten/",
 };
 const indicator_info = {
   Boendeform: {
     definition:
       "Andel (%) individer som bor i hyresrätt, bostadsrätt eller eget småhus.",
-    källa: "Statistiska centralbyrån (SCB) ",
-    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB). ",
+    källa: "Statistiska centralbyrån (SCB)",
+    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB).",
     läsa_mer_1_link:
       "https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/",
   },
   Familjetyp: {
     definition:
       "Andel (%) individer som bor ensamma utan barn, ensamma med barn, bor tillsammans utan barn eller bor tillsammans med barn.",
-    källa: "Statistiska centralbyrån (SCB) ",
-    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB). ",
+    källa: "Statistiska centralbyrån (SCB)",
+    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB).",
     läsa_mer_1_link:
       "https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/",
   },
   Födelseland: {
     definition: "Andel (%) individer födda i Sverige, Europa eller annat land.",
-    källa: "Statistiska centralbyrån (SCB) ",
-    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB). ",
+    källa: "Statistiska centralbyrån (SCB)",
+    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB).",
     läsa_mer_1_link:
       "https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/",
   },
   Åldersgrupper: {
     definition: "Andel (%) individer i olika åldersgrupper.",
-    källa: "Statistiska centralbyrån (SCB) ",
-    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
+    läsa_mer_1_text: "Människorna i Sverige, Statistiska centralbyrån (SCB)",
     läsa_mer_1_link:
       "https://www.scb.se/hitta-statistik/sverige-i-siffror/manniskorna-i-sverige/",
   },
   "Ekonomiskt bistånd": {
     definition:
       "Andel (%) individer som fått ekonomiskt bistånd i form av försörjningsstöd.",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Inkomst, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -66,7 +66,7 @@ const indicator_info = {
   "Huvudsaklig sysselsättning": {
     definition:
       "Andel (%) individer som studerar eller får sin huvudsakliga inkomst från förvärvsarbete, andel som får sin huvudsakliga inkomst från arbetslöshetsersättning (arbetslös) och andel som får sin huvudsakliga inkomst från förtidspension eller sjukpenning (sjukskriven)",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Arbete, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -75,7 +75,7 @@ const indicator_info = {
   Inkomstnivå: {
     definition:
       "Andel (%) individer som har inkomster som ligger inom gruppen med lägst inkomst i länet (första kvartilen), medellåg inkomst (andra kvartilen), medelhög inkomst (tredje kvartilen) och högst inkomst (fjärde kvartilen). Indikatorn beräknas genom att inkomstfördelningen i hela länet rangordnas och delas in i fyra lika stora grupper (kvartiler). Inkomsten i sin tur beräknas som familjens totala nettoinkomst dividerat med antal personer i familjen, viktat efter antal barn respektive vuxna.",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Inkomst, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -84,7 +84,7 @@ const indicator_info = {
   "24-åringar med bristfällig utbildning": {
     definition:
       "Andel (%) 24-åringar där högsta utbildning inte motsvarar treårig gymnasieutbildning eller tvåårig yrkesinriktad gymnasieutbildning.",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Utbildning - nyckeln till arbete. Sveriges kommuner och regioner (SKR)",
     läsa_mer_1_link:
@@ -93,7 +93,7 @@ const indicator_info = {
   "Barn i familjer med låg inkomst": {
     definition:
       "Andel (%) som lever i familjer där inkomster efter skatt och bidrag inte räcker till nödvändiga levnadsomkostnader, som mat, kläder, el och boende, enligt Statistikmyndigheten SCB:s beräkning av inkomst för skälig levnadsnivå.",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Inkomst, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -102,7 +102,7 @@ const indicator_info = {
   Utbildningsnivå: {
     definition:
       "Andel (%) individer med förgymnasial, gymnasial eller eftergymnasial utbildning som högsta utbildningsnivå.",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Utbildning, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -111,18 +111,18 @@ const indicator_info = {
   Gymnasiebehörighet: {
     definition:
       "Procentandelen elever med ett slutbetyg från grundskolan som ger behörighet till något av de nationella gymnasieprogrammen (inkl. yrkesprogrammen), av de elever som slutfört sin grundskoleutbildning under våren respektive år. Uppgiften anges utifrån elevens boendeort, inte skolornas geografiska placering. </br></br>Notera: Måttet är inte helt jämförbart med Skolverkets statistik. Andelen behöriga påverkas bl. a. av andelen nyligen invandrade, med ofullständiga kunskaper i svenska",
-    källa: "Statistiska centralbyrån (SCB) ",
+    källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 - Utbildning. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_1_link:
-      "https://www.folkhalsorapportstockholm.se/rapporten2/sociala-och-ekonomiska-forutsattningar/utbildning/ ",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/sociala-och-ekonomiska-forutsattningar/utbildning/",
     läsa_mer_2_text:
       "Beskrivande statistik, sök bland Skolverkets statistikrapporter",
     läsa_mer_2_link: "https://www.skolverket.se/sok-publikationer",
   },
   Livsvillkorsindex: {
     definition:
-      ' Livsvilkorindex är ett index som synliggör skillnader i sociala och ekonomiska förhållanden mellan bostadsområden. Indexet används bara för att jämföra olika områden med varandra och bygger på en sammanställning av sju olika variabler:<br><ol style="font-style: italic"><li>Andel som varit arbetslösa det senaste året;</li><li>Andel som erhållit ekonomiskt bistånd det senaste året;</li><li> Andel med förgymnasial utbildning;</li><li> Andel ensamstående föräldrar;</li><li> Andel utrikesfödda;</li><li> Medianinkomst;</li><li>Genomsnittlig boyta.</li></ol> Variablerna har standardiserats och vägts tillsammans för att sammanfatta så mycket av variationen i de olika variablerna som möjligt i ett index, ett så kallat livsvilkorindex. Indexet är ett relativt mått. Det innebär att ett områdes värde bara kan tolkas i jämförelse med andra områden som mäts med samma mått, och kan inte förstås som en oberoende siffra. Livsvillkorindexet är standardiserat så att det genomsnittliga värdet för Stockholms län är 100. Det innebär att alla områden som har ett värde under 100 präglas av mer sårbara livsvillkor än genomsnittet i länet och alla områden med värden över 100 präglas av mindre sårbara livsvillkor än genomsnittet i länet. Det vill säga, desto lägre värden, desto sämre är de genomsnittliga sociala och ekonomiska förhållanden i området (i termer av de sju variablerna som indexet bygger på) i jämförelse med andra områden i Stockholms län.',
+      'Livsvilkorindex är ett index som synliggör skillnader i sociala och ekonomiska förhållanden mellan bostadsområden. Indexet används bara för att jämföra olika områden med varandra och bygger på en sammanställning av sju olika variabler:<br><ol style="font-style: italic"><li>Andel som varit arbetslösa det senaste året;</li><li>Andel som erhållit ekonomiskt bistånd det senaste året;</li><li> Andel med förgymnasial utbildning;</li><li> Andel ensamstående föräldrar;</li><li> Andel utrikesfödda;</li><li> Medianinkomst;</li><li>Genomsnittlig boyta.</li></ol> Variablerna har standardiserats och vägts tillsammans för att sammanfatta så mycket av variationen i de olika variablerna som möjligt i ett index, ett så kallat livsvilkorindex. Indexet är ett relativt mått. Det innebär att ett områdes värde bara kan tolkas i jämförelse med andra områden som mäts med samma mått, och kan inte förstås som en oberoende siffra. Livsvillkorindexet är standardiserat så att det genomsnittliga värdet för Stockholms län är 100. Det innebär att alla områden som har ett värde under 100 präglas av mer sårbara livsvillkor än genomsnittet i länet och alla områden med värden över 100 präglas av mindre sårbara livsvillkor än genomsnittet i länet. Det vill säga, desto lägre värden, desto sämre är de genomsnittliga sociala och ekonomiska förhållanden i området (i termer av de sju variablerna som indexet bygger på) i jämförelse med andra områden i Stockholms län.',
     källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
       "Länsstyrelsen Stockholm, 2024. Regional lägesbild: Om livsvillkor, brott, narkotika samt otrygghet i Stockholms län 2023.",
@@ -131,7 +131,7 @@ const indicator_info = {
   "Amning vid 4 månaders ålder": {
     definition:
       "Andel (%) barn inom barnhälsovården som enbart eller delvis får bröstmjölk vid fyra månaders ålder. Barn som får enbart bröstmjölk och eventuella mineraler, vitaminer eller läkemedel, räknas som enbart ammande barn. Barn som får bröstmjölk, men också smakportioner, välling, bröstmjölksersättning eller hela måltider bestående av annan kost räknas som delvis ammande. Observera att det kan förekomma brister i data för olika år och man ska vara försiktig med att dra slutsatser från de år och område det gäller för. Data är inkomplett eller osäkra för: Norrtälje (år 2016–2018), Sigtuna (år 2016), Vallentuna (2020), Sollentuna (2021–2022), Solna (2021–2022), Haninge (2021), Tyresö (2021), Kungsholmen (2022).",
-    källa: "Barnhälsovårdens årsrapport ",
+    källa: "Barnhälsovårdens årsrapport",
     läsa_mer_1_text:
       "Årsrapport – barnhälsovård i Stockholms län 2025, Region Stockholm.",
     läsa_mer_1_link:
@@ -140,18 +140,18 @@ const indicator_info = {
   "Exponering för tobaksrök vid 8 månaders ålder": {
     definition:
       "Andel (%) barn vars mamma, pappa eller annan person som stadigvarande bor i familjen rökte dagligen när barnet var fyra veckor och när en uppföljningen gjordes vid åtta månaders ålder. Observera att det kan förekomma brister i data för olika år och man ska vara försiktig med att dra slutsatser från de år och område det gäller för. Data är inkomplett för: Norrtälje (2016–2018), Sigtuna (2016), Skärholmen (2017), Kungsholmen (2022).",
-    källa: "Barnhälsovårdens årsrapport ",
+    källa: "Barnhälsovårdens årsrapport",
     läsa_mer_1_text:
       "Årsrapport – barnhälsovård i Stockholms län 2025, Region Stockholm.",
     läsa_mer_1_link:
       "https://www.regionstockholm.se/dokument/halsa-och-vard/rapport/2026/arsrapport-barnhalsovard-i-stockholms-lan-2025/",
-    läsa_mer_3_text: "Sluta-röka-linjen",
-    läsa_mer_3_link: "https://www.slutarokalinjen.se",
+    läsa_mer_2_text: "Sluta-röka-linjen",
+    läsa_mer_2_link: "https://www.slutarokalinjen.se",
   },
   "Kariesfria 3-åringar": {
     definition:
       "Andel (%) treåringar utan kariesskadade tänder. Med skadade tänder avses tänder som har hål (karies), som dragits ut på grund av karies eller som fått fyllningar på grund av tidigare hål.",
-    källa: "Barnhälsovårdens årsrapport ",
+    källa: "Barnhälsovårdens årsrapport",
     läsa_mer_1_text:
       "Årsrapport – barnhälsovård i Stockholms län 2025, Region Stockholm.",
     läsa_mer_1_link:
@@ -159,8 +159,8 @@ const indicator_info = {
   },
   "Övervikt och obesitas 4-åringar": {
     definition:
-      "\nAndel (%) fyraåringar med övervikt och obesitas. Övervikt (utan obesitas) definieras som ISO-BMI 25–30 och obesitas definieras som ISO-BMI 30 eller mer. ISO-BMI är ett BMI som är anpassat för barn från två års ålder. Observera att det kan förekomma brister i data för olika år och man ska vara försiktig med att dra slutsatser från de år och område det gäller för. Data är inkomplett för: Södertälje (2016–2017), Norrtälje (2017, 2018, 2021), Sigtuna (2017), Skärholmen (2017, 2021, 2022, 2023), Österåker (2021) , Rinkeby-Kista (2021).\n",
-    källa: "Barnhälsovårdens årsrapport ",
+      "Andel (%) fyraåringar med övervikt och obesitas. Övervikt (utan obesitas) definieras som ISO-BMI 25–30 och obesitas definieras som ISO-BMI 30 eller mer. ISO-BMI är ett BMI som är anpassat för barn från två års ålder. Observera att det kan förekomma brister i data för olika år och man ska vara försiktig med att dra slutsatser från de år och område det gäller för. Data är inkomplett för: Södertälje (2016–2017), Norrtälje (2017, 2018, 2021), Sigtuna (2017), Skärholmen (2017, 2021, 2022, 2023), Österåker (2021) , Rinkeby-Kista (2021).",
+    källa: "Barnhälsovårdens årsrapport",
     läsa_mer_1_text:
       "Årsrapport – barnhälsovård i Stockholms län 2025, Region Stockholm.",
     läsa_mer_1_link:
@@ -169,7 +169,7 @@ const indicator_info = {
   "Anmälan socialtjänst via BVC": {
     definition:
       "Andel (%) barn i åldrarna 0–5 år per årskull kring vilka Barnavårdscentralen (BVC) gjort orosanmälan till socialtjänsten. Observera att det kan förekomma brister i data för olika år och man ska vara försiktig med att dra slutsatser från de år och område det gäller för. Data är inkomplett för: Norrtälje (år 2017–2018) och Kungsholmen (2022).",
-    källa: "Barnhälsovårdens årsrapport ",
+    källa: "Barnhälsovårdens årsrapport",
     läsa_mer_1_text:
       "Årsrapport – barnhälsovård i Stockholms län 2025, Region Stockholm.",
     läsa_mer_1_link:
@@ -178,7 +178,7 @@ const indicator_info = {
   "Vaccinationstäckning MPR": {
     definition:
       "Andel (%) barn per årskull som har vaccinerats mot mässling, påssjuka och röda hund (MPR) med minst en dos. Data för år 2022 gäller barn födda 2020 och så vidare. Observera att det kan förekomma brister i data för olika år och man ska vara försiktig med att dra slutsatser från de år och område det gäller för. Data är inkomplett för: Norrtälje (2016–2018), Sigtuna (2016), Kungsholmen (2022).",
-    källa: "Barnhälsovårdens årsrapport ",
+    källa: "Barnhälsovårdens årsrapport",
     läsa_mer_1_text:
       "Årsrapport – barnhälsovård i Stockholms län 2025, Region Stockholm.",
     läsa_mer_1_link:
@@ -255,7 +255,7 @@ const indicator_info = {
   "Tillit till polisen": {
     definition:
       "Andel (%) individer som uppger att de har ganska stort eller mycket stort förtroende för polisen.",
-    källa: "Region Stockholm Folkhälsoenkät",
+    källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
       "Folkhälsorapport 2023. Sociala och ekonomiska förutsättningar, sociala relationer. Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -264,7 +264,7 @@ const indicator_info = {
   "Tillit till riksdagen": {
     definition:
       "Andel (%) individer som uppger att de har ganska stort eller mycket stort förtroende för riksdagen.",
-    källa: "Region Stockholm Folkhälsoenkät",
+    källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 - Sociala relationer. Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -273,7 +273,7 @@ const indicator_info = {
   "Tillit till sjukvården": {
     definition:
       "Andel (%) individer som uppger att de har ganska stort eller mycket stort förtroende för sjukvården.",
-    källa: "Region Stockholm Folkhälsoenkät",
+    källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 - Sociala relationer. Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -310,13 +310,13 @@ const indicator_info = {
       "Andel (%) individer som uppger att trafikbuller (väg-, tåg- eller flygtrafik) medför störningar i eller i närheten av sin bostad (t.ex. svårt att somna eller svårt att ha fönster öppna på dagtid) varje vecka eller dagligen.",
     källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
-      "Buller i samhället, Centrum för arbets- och miljömedicin (CAMM) ",
+      "Buller i samhället, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_1_link:
       "https://www.camm.regionstockholm.se/miljohalsa-online/buller-i-samhallet/",
   },
   "Fallskada (diagnostiserad)": {
     definition:
-      "Andel (%) individer, 65 år eller äldre, som vårdats inom regionfinansierad öppen- eller slutenvård med lågenergifall (ICD-10 diagnoskoder: W00, W01, W05, W06, W07, W08, W09, W10, W17, W18, W19). Motsvarar i praktiken ett fall i samma plan eller mindre. ",
+      "Andel (%) individer, 65 år eller äldre, som vårdats inom regionfinansierad öppen- eller slutenvård med lågenergifall (ICD-10 diagnoskoder: W00, W01, W05, W06, W07, W08, W09, W10, W17, W18, W19). Motsvarar i praktiken ett fall i samma plan eller mindre.",
     källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Fallskador, Centrum för epidemiologi och samhällsmedicin (CES)",
@@ -334,11 +334,11 @@ const indicator_info = {
   "Vaccination mot säsongsinfluensa": {
     definition:
       "Andel (%) individer, 65 år eller äldre, som är vaccinerade mot säsongsinfluensa.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsomyndighetens samlingssida om vaccination mot influensa",
     läsa_mer_1_link:
-      "https://www.folkhalsomyndigheten.se/smittskydd-beredskap/vaccinationer/vaccinationer-i-sverige/influensa/",
+      "https://www.folkhalsomyndigheten.se/vara-amnesomraden/vaccinationer/vaccinationer-a-o/vaccination-mot-influensa/",
     läsa_mer_2_text:
       "Budgetpåverkansanalys av vaccinationsprogram för äldre. Rapport 2023:3. Stockholm  centrum för hälsoekonomi (StoCHE).",
     läsa_mer_2_link:
@@ -355,11 +355,11 @@ const indicator_info = {
   "Vaccination mot covid-19": {
     definition:
       "Andel (%) individer, 65 år eller äldre, som har haft minst en vaccination mot covid-19 under året.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsomyndighetens samlingssida om vaccination mot covid-19",
     läsa_mer_1_link:
-      "https://www.folkhalsomyndigheten.se/smittskydd-beredskap/vaccinationer/vaccinationer-i-sverige/vaccination-mot-covid-19/",
+      "https://www.folkhalsomyndigheten.se/vara-amnesomraden/vaccinationer/vaccinationer-a-o/vaccination-mot-covid-19/",
     läsa_mer_2_text:
       "Strategier för att öka vaccinationstäckningen – en kunskapsöversikt.  Rapport 2022:7. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_2_link:
@@ -371,7 +371,7 @@ const indicator_info = {
   },
   "Demens (diagnostiserad)": {
     definition:
-      "Andel (%) individer, 65 år eller äldre, som vårdats inom regionfinansierad öppen- eller slutenvård med demens. Demens utgörs av demens vid Alzheimers sjukdom (ICD-10 F00), vaskulär demens (ICD-10 F01), demens vid andra sjukdomar (ICD-10 F02), ospecificerad demens (ICD-10 F03) samt, eller Alzheimers sjukdom (ICD-10 G30).\xa0",
+      "Andel (%) individer, 65 år eller äldre, som vårdats inom regionfinansierad öppen- eller slutenvård med demens. Demens utgörs av demens vid Alzheimers sjukdom (ICD-10 F00), vaskulär demens (ICD-10 F01), demens vid andra sjukdomar (ICD-10 F02), ospecificerad demens (ICD-10 F03) samt, eller Alzheimers sjukdom (ICD-10 G30).",
     källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Demens, Centrum för epidemiologi och samhällsmedicin (CES)",
@@ -403,7 +403,7 @@ const indicator_info = {
   "Deltagande i mammografi": {
     definition:
       "Andel (%) kvinnor i åldern 40–74 år som efter kallelse till screening för bröstcancer genomfört mammografiundersökning.",
-    källa: "Regionalt cancercentrum Stockholm Gotland (RCC) ",
+    källa: "Regionalt cancercentrum Stockholm Gotland (RCC)",
     läsa_mer_1_text:
       "Nationellt vårdprogram bröstcancerscreening, Regionala cancercentrum i samverkan",
     läsa_mer_1_link:
@@ -419,31 +419,31 @@ const indicator_info = {
   Öppenvårdsbesök: {
     definition:
       "Antal öppenvårdsbesök per 1 000 invånare inom primärvård, psykiatri och somatisk specialistvård (hemsjukvård, palliativ vård, BVC, MVC och kommunal sjukvård ingår inte). Öppenvårdsbesök avser journalförda kontakter med sjukvårdsmottagningar, i form av fysiskt besök, telefonkontakt eller nätläkarbesök. Vårdvolymerna kan ibland variera i viss mån mellan åren på grund av förändringar i vårdorganisationen eller registreringsrutiner, men också på grund av slumpvariationer i sjukdomars förekomst.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
   },
   Slutenvårdstillfällen: {
     definition:
-      "Antal slutenvårdstillfällen (dvs. inläggningar på sjukhus) per 1 000 invånare inom geriatrik, psykiatri och somatisk specialistvård (hemsjukvård, palliativ vård, förlossningsvård och intagningsavdelning på sjukhus ingår inte). Vårdvolymerna kan ibland variera mellan åren på grund av förändringar i vårdorganisationen eller registreringsrutiner, men också på grund av slumpvariationer i sjukdomars förekomst.",
-    källa: "VAL-databaserna ",
+      "Antal slutenvårdstillfällen (dvs. inläggningar på sjukhus) per 1 000 invånare inom geriatrik, psykiatri och somatisk specialistvård (hemsjukvård, palliativ vård, förlossningsvård och intagningsavdelning på sjukhus ingår inte). Vårdvolymerna kan ibland variera i viss mån mellan åren på grund av förändringar i vårdorganisationen eller registreringsrutiner, men också på grund av slumpvariationer i sjukdomars förekomst.",
+    källa: "VAL-databaserna",
   },
   "Deltagande i föräldraskapsstöd under graviditet": {
     definition:
       "Andel (%) gravida som var förstföderskor och deltog i föräldraskapsstöd.\n\nFöräldraskapsstöd under graviditeten är en del av barnmorskemottagningarnas uppdrag. Syftet med föräldraskapsstödet är att främja barnets hälsa och utveckling genom att uppmärksamma och stärka föräldraskapet och föräldrars förmåga att möta det väntade barnet. Stödet innefattar både förlossnings- och föräldra¬förberedelse. Stödet kan erbjudas i olika former: gruppträffar, storgruppsföreläsningar, enskilt stöd, digitala gruppträffar eller enskilt digitalt informationsstöd. Målsättningen är att föräldraskapsstöd ska erbjudas alla blivande och nyblivna föräldrar",
     källa: "Graviditetsregistret",
     läsa_mer_1_text:
-      "Årsrapport.  Barnmorskemottagningarna i Stockholms län 2023, Region Stockholm (pdf)\n",
+      "Årsrapport Barnmorskemottagningarna i Stockholms län 2025 (pdf)",
     läsa_mer_1_link:
-      "https://kunskapsstodforvardgivare.se/download/18.37e7d4a9192711eeaaa1479a/1729071091738/Arsrapport-modrahalsovard-2023.pdf",
+      "https://kunskapsstodforvardgivare.se/download/18.1eab1a751a0ada6858313d4/1791210336158/Arsrapport-mhv-2025.pdf",
     läsa_mer_2_text:
       "Hälsa under graviditet och nyföddhetsperiod. Rapport 2023:3, Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_2_link:
       "https://www.folkhalsoguiden.se/publikationer/ces-rapport-20233-halsa-under-graviditet-och-nyfoddhetsperiod/",
     läsa_mer_3_text:
-      "Graviditetsregistrets årsrapport 2023. (pdf, medscinet.com)",
+      "Graviditetsregistrets årsrapport 2025 (pdf, medscinet.com)",
     läsa_mer_3_link:
-      "https://www.medscinet.com/GR/uploads/hemsida/Graviditetsregistrets%20%C3%85rsrapport%202023%201.0.pdf",
+      "https://www.medscinet.com/GR/uploads/hemsida/Graviditetsregistrets%20A%CC%8Arsrapport%202025%20v1.pdf",
     läsa_mer_4_text:
-      "Graviditet, förlossning och tiden efter - Nationellt kunskapsstöd för kontinuitet i vårdkedjan och vård på rätt nivå, Socialstyrelsen 2022 (pdf). ",
+      "Graviditet, förlossning och tiden efter - Nationellt kunskapsstöd för kontinuitet i vårdkedjan och vård på rätt nivå, Socialstyrelsen 2022 (pdf).",
     läsa_mer_4_link:
       "https://www.socialstyrelsen.se/globalassets/sharepoint-dokument/artikelkatalog/kunskapsstod/2022-12-8287.pdf",
     läsa_mer_5_text:
@@ -457,7 +457,7 @@ const indicator_info = {
   },
   "Psykisk ohälsa": {
     definition:
-      'Andel (%) individer som lider av psykisk ohälsa mätt med Kessler Psychological Distress Scale (K6). K6 består av sex frågor om psykisk ohälsa under de senaste 30 dagarna och hur stor del av tiden besvären funnits. Ett värde på 8 eller mer räknas som psykisk ohälsa.<br><br><b>Varför syns inte utvecklingen över tid?</b><br>Sedan 1990 har den psykiska ohälsan i Stockholms län mätts med tolvfrågorsversionen av General Health Questionnaire (GHQ-12). I senaste folkhälsoenkäten, Hälsa Stockholm 2021, ersättes GHQ-12 med ett motsvarande mätverktyg: sexfrågorsversionen av Kessler Psychological Distress Scale (K6)<br>Både GHQ-12 och K6 är utvecklade som screeningsinstrument för psykisk ohälsa, men skiljer sig i längd, svarsalternativ och till viss del i innehåll. På grund av skillnaderna kan man inte direkt jämföra ett visst värde i GHQ-12 med ett visst värde i K6, och vice versa. Folkhälsokollen redovisar därför enbart data för 2021 mätt med K6.<br><br><b>Se utvecklingen över tid på länsnivå</b><br>Ett visst urval av deltagarna i 2021 års folkhälsoenkät (de som ingår i Stockholm Public Health Cohort) har fått besvara GHQ-12-frågorna i enkäten. Det gör att vi kan redovisa en tidstrend för psykisk hälsa på länsnivå.<br><br><button class="buttonLink" title="https://www.folkhalsokollen.se/webbverktyg/psykisk-halsa-over-tid-i-stockholms-lan" role="link" onclick="window.open(\'https://www.folkhalsokollen.se/webbverktyg/psykisk-halsa-over-tid-i-stockholms-lan\', \'_blank\')">Tidstrend för psykisk ohälsa på länsnivå och information om GHQ-12 och K6</button>\n',
+      'Andel (%) individer som lider av psykisk ohälsa mätt med Kessler Psychological Distress Scale (K6). K6 består av sex frågor om psykisk ohälsa under de senaste 30 dagarna och hur stor del av tiden besvären funnits. Ett värde på 8 eller mer räknas som psykisk ohälsa.<br><br><b>Varför syns inte utvecklingen över tid?</b><br>Sedan 1990 har den psykiska ohälsan i Stockholms län mätts med tolvfrågorsversionen av General Health Questionnaire (GHQ-12). I senaste folkhälsoenkäten, Hälsa Stockholm 2021, ersättes GHQ-12 med ett motsvarande mätverktyg: sexfrågorsversionen av Kessler Psychological Distress Scale (K6)<br>Både GHQ-12 och K6 är utvecklade som screeningsinstrument för psykisk ohälsa, men skiljer sig i längd, svarsalternativ och till viss del i innehåll. På grund av skillnaderna kan man inte direkt jämföra ett visst värde i GHQ-12 med ett visst värde i K6, och vice versa. Folkhälsokollen redovisar därför enbart data för 2021 mätt med K6.<br><br><b>Se utvecklingen över tid på länsnivå</b><br>Ett visst urval av deltagarna i 2021 års folkhälsoenkät (de som ingår i Stockholm Public Health Cohort) har fått besvara GHQ-12-frågorna i enkäten. Det gör att vi kan redovisa en tidstrend för psykisk hälsa på länsnivå.<br><br><button class="buttonLink" title="https://www.folkhalsokollen.se/webbverktyg/psykisk-halsa-over-tid-i-stockholms-lan" role="link" onclick="window.open(\'https://www.folkhalsokollen.se/webbverktyg/psykisk-halsa-over-tid-i-stockholms-lan\', \'_blank\')">Tidstrend för psykisk ohälsa på länsnivå och information om GHQ-12 och K6</button>',
     källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
       "Inriktning 2024-2026 - Uppdrag Psykisk Hälsa i Stockholms län",
@@ -491,7 +491,7 @@ const indicator_info = {
     läsa_mer_2_text:
       "Tidigare vårdkonsumtion bland alla personer som dog suicid i Stockholms län år 2011 till 2016. Rapport 2021:2, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_2_link:
-      "https://www.folkhalsoguiden.se/publikationer/ces-rapport-20212-tidigare-vardkonsumtion-bland-alla-personer-som-dog-i-suicid-i-stockholms-lan-ar-20112016/ ",
+      "https://www.folkhalsoguiden.se/publikationer/ces-rapport-20212-tidigare-vardkonsumtion-bland-alla-personer-som-dog-i-suicid-i-stockholms-lan-ar-20112016/",
     läsa_mer_3_text:
       "Suicidkommunikation på digitala plattformar. Rapport 2021. Nationellt centrum för suicidforskning (NASP).",
     läsa_mer_3_link:
@@ -532,7 +532,7 @@ const indicator_info = {
   },
   "Spänd arbetssituation": {
     definition:
-      "Andel (%) individer som har ett spänt arbete som definieras som höga arbetskrav i relation till låg kontroll över vad som ska utföras och hur. Höga arbetskrav definieras som de som uppger att de har inte tillräckligt med tid för att hinna med sina arbetsuppgifter eller uppger att det förekommer motstridiga krav i sitt arbete. Låg kontroll definieras som de som uppger att arbetet inte ger dem möjlighet att lära sig något nytt och att utvecklas i arbetet, att de inte har frihet att bestämma vad som ska utföras i sitt arbete eller hur det ska utföras.",
+      "Andel (%) individer som har ett spänt arbete som definieras som höga arbetskrav i relation till låg kontroll över vad som ska utföras och hur. Höga arbetskrav definieras som de som uppger att de har inte tillräckligt med tid för att hinna med sina arbetsuppgifter eller uppger att det förekommer motstridiga krav i sitt arbete. Låg kontroll definieras som de som uppger att arbetet inte ger dem möjlighet att lära sig något nytt och att utvecklas i arbetet, uppger att de inte har frihet att bestämma vad som ska utföras i sitt arbete eller hur det ska utföras.",
     källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
       "Arbetshälsorapport Stockholms län 2024, Centrum för arbets- och miljömedicin (CAMM)",
@@ -542,7 +542,7 @@ const indicator_info = {
   "Depression och ångest (diagnostiserad)": {
     definition:
       "Andel (%) individer, 18 år eller äldre, som vårdats inom regionfinansierad öppen- eller slutenvård med diagnosen depression, ångest eller stressrelaterade tillstånd (ICD-10-diagnos F32-F34, F38 F39, F40-F43). Observera att eftersom data bygger på rapporterade diagnoser från vården skulle skillnader mellan områden eller över tid, delvis kunna bero på skillnader i registreringen av diagnoser. Måttet redovisar individer med en registrerad diagnos och täcker därför inte hela andelen som lider av depression och ångest. Säkerheten i talen är mindre i de kommuner eller stadsdelar med en mindre befolkningsstorlek, som till exempel i Salem, Nykvarn och Vaxholm.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Depression och ångest, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -563,7 +563,7 @@ const indicator_info = {
   "Adhd (diagnostiserad)": {
     definition:
       "Andel (%) individer, 0–17 år eller 18–29 år, som vårdats inom regionfinansierad öppen- eller slutenvård med en adhd-diagnos (ICD-10-diagnos F90). Observera att eftersom data bygger på rapporterade diagnoser från vården skulle skillnader mellan områden eller över tid, delvis kunna bero på skillnader i registreringen av diagnoser. Måttet redovisar individer med en registrerad diagnos och täcker därför inte hela andelen som har adhd. Säkerheten i talen är mindre i de kommuner eller stadsdelar med en mindre befolkningsstorlek, som till exempel i Salem, Nykvarn och Vaxholm.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Autismspektrumtillstånd och adhd bland barn och ungdomar i Stockholms län\nFörekomst av diagnoser i befolkningen samt vårdkonsumtion: Uppföljningsrapport år 2024 (Rapport 2024:2), Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -593,7 +593,7 @@ const indicator_info = {
   "Autismspektrumtillstånd (diagnostiserad)": {
     definition:
       "Andel (%) individer, 0–17 år eller 18–29 år, som vårdats inom regionfinansierad öppen- eller slutenvård med diagnosen autismspektrumtillstånd (ICD-10-diagnos F84). Observera att eftersom data bygger på rapporterade diagnoser från vården skulle skillnader mellan områden eller över tid, delvis kunna bero på skillnader i registreringen av diagnoser. Måttet redovisar individer med en registrerad diagnos och täcker därför inte hela andelen som har autismspektrumtillstånd. Säkerheten i talen är mindre i de kommuner eller stadsdelar med en mindre befolkningsstorlek, som till exempel i Salem, Nykvarn och Vaxholm.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Autismspektrumtillstånd och adhd bland barn och ungdomar i Stockholms län\nFörekomst av diagnoser i befolkningen samt vårdkonsumtion: Uppföljningsrapport år 2024 (Rapport 2024:2), Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -657,9 +657,9 @@ const indicator_info = {
     läsa_mer_1_link:
       "https://www.folkhalsorapportstockholm.se/rapporten2/levnadsvanor/droganvandning/",
     läsa_mer_2_text:
-      "Inslag av cannabis vid dödligt våld i Stockholm ooch i Sverige. Rapport 2022:1. Centrum för epidemiologi och samhällsmedicin (CES). ",
+      "Inslag av cannabis vid dödligt våld i Stockholm ooch i Sverige. Rapport 2022:1. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_2_link:
-      "https://www.folkhalsoguiden.se/publikationer/ces-rapport-20221-inslag-av-cannabis-vid-dodligt-vald-i-stockholm-och-i-sverige/ ",
+      "https://www.folkhalsoguiden.se/publikationer/ces-rapport-20221-inslag-av-cannabis-vid-dodligt-vald-i-stockholm-och-i-sverige/",
     läsa_mer_3_text:
       "Cannabisbrottens geografi i Stockholms län. Rapport 2022:2. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_3_link:
@@ -724,14 +724,14 @@ const indicator_info = {
   },
   "Riskbruk alkohol": {
     definition:
-      "Andel (%) individer som uppger en alkoholkonsumtion som definieras som riskbruk. Riskbruk är definierat som sex poäng eller mer för män och fem poäng eller mer för kvinnor i AUDIT-C skalan. AUDIT-C är ett kort screeningsinstrument för att ringa in riskbruk. Gränsvärden är de som Folkhälsomyndigheten använt i nationella folkhälsoundersökningen Hälsa på lika villkor (HLV) 2004-2022. ",
+      "Andel (%) individer som uppger en alkoholkonsumtion som definieras som riskbruk. Riskbruk är definierat som sex poäng eller mer för män och fem poäng eller mer för kvinnor i AUDIT-C skalan. AUDIT-C är ett kort screeningsinstrument för att ringa in riskbruk. Gränsvärden är de som Folkhälsomyndigheten använt i nationella folkhälsoundersökningen Hälsa på lika villkor (HLV) 2004-2022.",
     källa: "Region Stockholms folkhälsoenkät",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Alkoholvanor, Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_1_link:
       "https://www.folkhalsorapportstockholm.se/rapporten2/levnadsvanor/alkoholvanor/",
     läsa_mer_2_text:
-      "Stockholmarnas alkoholvanor. Rapport 2022:12. Centrum för epidemiologi och samhällsmedicin (CES).\n",
+      "Stockholmarnas alkoholvanor. Rapport 2022:12. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_2_link:
       "https://www.folkhalsoguiden.se/publikationer/ces-rapport-202212/",
     läsa_mer_3_text: "Alkoholhjälpen",
@@ -813,7 +813,7 @@ const indicator_info = {
     läsa_mer_3_text:
       "Personer med omfattande funktionsnedsättning i Stockholms län. Rapport 2023:9. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_3_link:
-      "\nhttps://www.folkhalsoguiden.se/publikationer/ces-rapport-20239-personer-med-omfattande-funktionsnedsattning-i-stockholms-lan/",
+      "https://www.folkhalsoguiden.se/publikationer/ces-rapport-20239-personer-med-omfattande-funktionsnedsattning-i-stockholms-lan/",
   },
   "Självskattad hälsa": {
     definition:
@@ -900,9 +900,9 @@ const indicator_info = {
       "Antal år som i genomsnitt återstår att leva vid födseln för en person enligt den gällande dödligheten vid tidpunkten. Beräkningarna är gjorda av demografer vid Statistiska centralbyrån (SCB), på beställning av Tillväxt- och regionplaneförvaltningen, Region Stockholm.",
     källa: "Statistiska centralbyrån (SCB)",
     läsa_mer_1_text:
-      "Folkhälsorapport 2023 - Hälsoläget i Stockholm. Centrum för epidemiologi och samhällsmedicin (CES). ",
+      "Folkhälsorapport 2023 - Hälsoläget i Stockholm. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_1_link:
-      "https://www.folkhalsorapportstockholm.se/rapporten2/introduktion-och-metod/halsolaget-i-stockholms-lan/ ",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/introduktion-och-metod/halsolaget-i-stockholms-lan/",
     läsa_mer_2_text:
       "Medellivslängden i Sverige, Statistiska Centralbyrån (SCB)",
     läsa_mer_2_link:
@@ -910,17 +910,17 @@ const indicator_info = {
   },
   Ohälsodagar: {
     definition:
-      "Genomsnittligt antal dagar med ohälsa som ersatts genom socialförsäkringarna, det vill säga utöver de 14 dagar som arbetsgivaren bekostar. Dagar med ohälsa består av summan av sjukpenningdagar, rehabiliteringsdagar samt dagar med arbetsskadeersättning och sjukersättning eller aktivitetsersättning. ",
-    källa: "Statistiska centralbyrån (SCB) ",
+      "Genomsnittligt antal dagar med ohälsa som ersatts genom socialförsäkringarna, det vill säga utöver de 14 dagar som arbetsgivaren bekostar. Dagar med ohälsa består av summan av sjukpenningdagar, rehabiliteringsdagar samt dagar med arbetsskadeersättning och sjukersättning eller aktivitetsersättning.",
+    källa: "Statistiska centralbyrån (SCB)",
   },
   "Hjärtinfarkt (ålder nyinsjuknade)": {
     definition:
       "Medelåldern för nyinsjuknande i hjärtinfarkt, vilket definieras som ett vårdtillfälle med någon av huvuddiagnoserna I21, I22 (ICD-10) hos individer som aldrig tidigare haft en hjärtinfarkt eller där det gått minst sju år sedan den senaste. Resultaten redovisas som ett femårsmedelvärde.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Hjärtinfarkt och stroke, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
-      "\nhttps://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/hjartinfarkt-och-stroke/",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/hjartinfarkt-och-stroke/",
     läsa_mer_2_text:
       "Screening av hypertoni vid Region Stockholms vårdcentraler. Rapport 2025:1. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_2_link:
@@ -929,7 +929,7 @@ const indicator_info = {
   "Stroke (ålder nyinsjuknade)": {
     definition:
       "Medelåldern för nyinsjuknande i stroke, vilket definieras som ett vårdtillfälle med någon av huvuddiagnoserna I60, I61, I63, I64 (ICD-10) hos individer som aldrig tidigare haft en stroke, eller där det gått minst sju år sedan man senast vårdades för stroke. Resultaten redovisas som ett femårsmedelvärde.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Hjärtinfarkt och stroke, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
@@ -946,24 +946,24 @@ const indicator_info = {
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Cancer, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
-      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/ ",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/",
     läsa_mer_2_text:
       "Regional cancerplan Stockholm-Gotland 2024–2027, Regionalt cancercentrum Stockholm Gotland",
     läsa_mer_2_link:
-      " https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
+      "https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
   },
   "Tjock- och ändtarmscancer": {
     definition:
-      "Antal nya fall av tjock- och ändtarmscancer per 100 000 invånare. Som årtal beräknas tidpunkten för första diagnosen under perioden 2006–2019 ur Cancerregistret. ",
+      "Antal nya fall av tjock- och ändtarmscancer per 100 000 invånare. Som årtal beräknas tidpunkten för första diagnosen under perioden 2006–2019 ur Cancerregistret.",
     källa: "Regionalt cancercentrum Stockholm Gotland (RCC)",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Cancer, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
-      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/ ",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/",
     läsa_mer_2_text:
       "Regional cancerplan Stockholm-Gotland 2024–2027, Regionalt cancercentrum Stockholm Gotland",
     läsa_mer_2_link:
-      " https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
+      "https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
   },
   Bröstcancer: {
     definition:
@@ -976,7 +976,7 @@ const indicator_info = {
     läsa_mer_2_text:
       "Regional cancerplan Stockholm-Gotland 2024–2027, Regionalt cancercentrum Stockholm Gotland",
     läsa_mer_2_link:
-      "\n https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
+      "https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
   },
   Prostatacancer: {
     definition:
@@ -985,11 +985,11 @@ const indicator_info = {
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Cancer, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
-      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/ ",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/",
     läsa_mer_2_text:
       "Regional cancerplan Stockholm-Gotland 2024–2027, Regionalt cancercentrum Stockholm Gotland",
     läsa_mer_2_link:
-      " https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
+      "https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
     läsa_mer_3_text:
       "Mäns erfarenheter av organiserad prostatacancertestning. Rapport 2024:5. Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_3_link:
@@ -1001,17 +1001,17 @@ const indicator_info = {
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Cancer, Centrum för epidemiologi och samhällsmedicin (CES)",
     läsa_mer_1_link:
-      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/ ",
+      "https://www.folkhalsorapportstockholm.se/rapporten2/sjukdomar-och-skador/cancer/",
     läsa_mer_2_text:
       "Regional cancerplan Stockholm-Gotland 2024–2027, Regionalt cancercentrum Stockholm Gotland",
     läsa_mer_2_link:
-      " https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
+      "https://cancercentrum.se/omrcc/uppdragochstyrning/utvecklingsplaner/cancerplan20242027.8989.html",
   },
   nan: {},
   "Sjukhusinläggning med covid-19": {
     definition:
       "Antal slutenvårdstillfällen (dvs. inläggning på sjukhus) per 10 000 invånare med covid-19 som huvuddiagnos.",
-    källa: "VAL-databaserna ",
+    källa: "VAL-databaserna",
     läsa_mer_1_text:
       "Rapporter om covid-19, utgivna av Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_1_link:
@@ -1020,53 +1020,49 @@ const indicator_info = {
   "Störs mycket av trafikbuller": {
     definition:
       "Andel (%) av befolkningen i Stockholms län som uppger att de är mycket eller väldigt mycket störda av trafikbuller (väg-, spår- och flygtrafik sammantaget) i eller i närheten av sin bostad.",
-    källa: "Miljöhälsoenkäten",
+    källa: "Miljöhälsoenkäten 2023",
     läsa_mer_1_text:
-      "Miljöhälsorapport Stockholms län 2017, Centrum för arbets- och miljömedicin (CAMM)",
+      "Miljöhälsorapporter, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_1_link:
-      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/bestall-miljohalsorapport/",
+      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/",
     läsa_mer_2_text:
-      "Miljöhälsorapport Stockholms län 2021, Centrum för arbets- och miljömedicin (CAMM)",
+      "Kapitlet om buller i Miljöhälsa online, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_2_link:
-      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/bestall-miljohalsorapport2021/",
-    läsa_mer_3_text:
-      "Kapitlet om buller i samhället på Miljöhälsa Online, från Centrum för Arbets- och Miljömedicin",
-    läsa_mer_3_link:
-      "https://www.camm.regionstockholm.se/miljohalsa-online/buller-i-samhallet/",
+      "https://www.camm.regionstockholm.se/miljohalsa-online/miljohalsofakta/buller-i-samhallet/",
   },
   "Upplevelse av dålig luftkvalitet": {
     definition:
       "Andel (%) av befolkningen i Stockholms län som rapporterar dålig eller mycket dålig luftkvalitet utomhus i närheten av sin bostad.",
-    källa: "Miljöhälsoenkäten",
+    källa: "Miljöhälsoenkäten 2023",
     läsa_mer_1_text:
-      "Miljöhälsorapport Stockholms län 2017, Centrum för arbets- och miljömedicin (CAMM)",
+      "Miljöhälsorapporter, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_1_link:
-      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/bestall-miljohalsorapport/",
+      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/",
     läsa_mer_2_text:
-      "Miljöhälsorapport Stockholms län 2021, Centrum för arbets- och miljömedicin (CAMM)",
+      "Kapitlet om luftföroreningar utomhus på Miljöhälsa online, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_2_link:
-      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/bestall-miljohalsorapport2021/",
-    läsa_mer_3_text:
-      "Kapitlet om luftföroreningar utomhus på Miljöhälsa Online, från Centrum för Arbets- och Miljömedicin",
-    läsa_mer_3_link:
       "https://www.camm.regionstockholm.se/miljohalsa-online/luftfororeningar-utomhus/",
   },
   "Grönska på gångavstånd från bostaden saknas": {
     definition:
       "Andel (%) av befolkningen i Stockholms län som anger att grönområde på gångavstånd från bostaden saknas.",
-    källa: "Miljöhälsoenkäten 2023\n",
+    källa: "Miljöhälsoenkäten 2023",
     läsa_mer_1_text:
-      "Miljöhälsorapport Stockholms län 2017, Centrum för arbets- och miljömedicin (CAMM)",
+      "Miljöhälsorapporter, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_1_link:
-      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/bestall-miljohalsorapport/",
+      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/",
     läsa_mer_2_text:
-      "Miljöhälsorapport Stockholms län 2021, Centrum för arbets- och miljömedicin (CAMM)",
+      "Kapitel om grönstruktur på Miljöhälsa online, Centrum för arbets- och miljömedicin (CAMM)",
     läsa_mer_2_link:
-      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/bestall-miljohalsorapport2021/",
+      "https://www.camm.regionstockholm.se/miljohalsa-online/miljohalsofakta/gronstruktur/",
     läsa_mer_3_text:
       "Kapitlet om Grönstruktur på Miljöhälsa online, från Centrum för Arbets- och Miljömedicin (CAMM)",
     läsa_mer_3_link:
       "https://www.camm.regionstockholm.se/miljohalsa-online/gronstruktur/",
+    läsa_mer_4_text:
+      "Miljöhälsorapport 2025, Centrum för arbets- och miljömedicin (CAMM)",
+    läsa_mer_4_link:
+      "https://www.camm.regionstockholm.se/rapporter-och-faktablad/rapporter/miljohalsorapporter/miljohalsorapport-2025/",
   },
   "Använder e-cigaretter dagligen eller ibland": {
     definition:
@@ -1180,7 +1176,7 @@ const indicator_info = {
   },
   "Har testat cannabis någon gång": {
     definition:
-      "Andel (%) elever som uppger att testat hasch eller marijuana någon gång. ",
+      "Andel (%) elever som uppger att testat hasch eller marijuana någon gång.",
     källa: "Stockholmsenkäten",
     läsa_mer_1_text:
       "Rapporter om cannabis och unga vuxna. Centrum för epidemiologi och samhällsmedicin (CES).",
@@ -1189,14 +1185,14 @@ const indicator_info = {
   },
   "Storkonsumerar alkohol minst en gång i månaden": {
     definition:
-      "Andel (%) unga som uppger att de någon gång per månad eller oftare vid samma tillfälle konsumerar mer än motsvarande 18 cl fyrtioprocentig sprit (en halv kvarting) eller en helflaska vin eller fyra flaskor starkcider/alkoläsk eller fyra burkar starköl eller sex burkar folköl. ",
+      "Andel (%) unga som uppger att de någon gång per månad eller oftare vid samma tillfälle konsumerar mer än motsvarande 18 cl fyrtioprocentig sprit (en halv kvarting) eller en helflaska vin eller fyra flaskor starkcider/alkoläsk eller fyra burkar starköl eller sex burkar folköl.",
     källa: "Stockholmsenkäten",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Alkoholvanor, Centrum för epidemiologi och samhällsmedicin (CES).",
     läsa_mer_1_link:
       "https://www.folkhalsorapportstockholm.se/rapporten2/levnadsvanor/alkoholvanor/",
   },
-  "Har testat lustgas någon gång": {
+  "Har testat lustgas någon gång ": {
     definition:
       "Andel (%) unga som uppger att de någon gång testat att sniffa tex lustgas, frågan inkluderar även butangas från tändare eller drivgas från sprayburkar. Lustgas (dikväveoxid) används inom vården som smärtlindring och då tillsammans med syrgas. När ungdomar använder lustgas kommer den ofta från livsmedelshandeln, avsedd som drivgas för bland annat gräddsifoner. Gasen är färglös och ger upphov till ett kortvarigt rus.",
     källa: "Stockholmsenkäten",
@@ -1209,7 +1205,7 @@ const indicator_info = {
   },
   "Huvudvärk minst en gång per vecka": {
     definition:
-      "Andel (%) unga som uppger att de haft huvudvärk en gång per vecka eller oftare under det senaste läsåret. ",
+      "Andel (%) unga som uppger att de haft huvudvärk en gång per vecka eller oftare under det senaste läsåret.",
     källa: "Stockholmsenkäten",
     läsa_mer_1_text:
       "Folkhälsorapport 2023 – Smärta, Centrum för epidemiologi och samhällsmedicin (CES).",
